@@ -1,0 +1,22 @@
+{
+  "name": "relay-messaging",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "build": "vite build",
+    "start": "node server/main.js",
+    "demo": "node server/main.js --demo",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongodb": "^6.21.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "socket.io": "^4.8.3",
+    "socket.io-client": "^4.8.3"
+  },
+  "devDependencies": { "vite": "^7.3.1" }
+}
